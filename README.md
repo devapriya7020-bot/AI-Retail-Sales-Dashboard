@@ -89,3 +89,8 @@ This project demonstrates how Power BI can be used to analyze retail sales data 
 **Project:** AI-Assisted Retail Sales Analysis & Interactive Dashboard  
 **Domain:** Data Analytics  
 **Developed Using:** Microsoft Power BI and Excel
+
+
+## Dashboard Preview
+
+![Retail Sales Dashboard](dashboard.png)
