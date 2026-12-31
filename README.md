@@ -93,4 +93,5 @@ This project demonstrates how Power BI can be used to analyze retail sales data 
 
 ## Dashboard Preview
 
-![Retail Sales Dashboard](dashboard.png)
+<img width="960" height="540" alt="dashborad" src="https://github.com/user-attachments/assets/2a96c0ea-288f-4112-a0d2-6904d8078dbb" />
+
